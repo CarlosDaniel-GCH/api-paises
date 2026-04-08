@@ -37,7 +37,7 @@ const banderillas = data => {
                     <b>Region:</b> ${item.region}
                 </p>
                 <p>
-                    <a href="pais.html?name=${item.name.common}">Mas información</a>
+                    <button class="btn-info" onclick="window.location.href='pais.html?name=${item.name.common}'">Mas información</button>
                 </p>
             </div>
             </article>
